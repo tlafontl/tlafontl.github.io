@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Lafont-Lumbreras Timéo</title>
+    
+    <!-- Importation de Tailwind CSS sans installation -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Importation des icônes FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Configuration des couleurs et styles personnalisés -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#f97316',
+                        bglight: '#f9fafb'
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer components {
+            .card {
+                @apply bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition duration-300;
+            }
+            .section-title {
+                @apply text-4xl font-bold text-center mb-4 text-gray-900;
+            }
+            .section-subtitle {
+                @apply text-xl text-center text-gray-500 mb-12;
+            }
+        }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="text-gray-800 antialiased pt-16">
+
+    <!-- HEADER -->
+    <header class="fixed top-0 left-0 right-0 bg-white shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="text-xl font-bold text-blue-600">My Portfolio</div>
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#welcome" class="text-gray-600 hover:text-blue-600 transition">Welcome</a>
+                    <a href="#engineering" class="text-gray-600 hover:text-blue-600 transition">Engineering</a>
+                    <a href="#mobility" class="text-gray-600 hover:text-blue-600 transition">Mobility</a>
+                    <a href="#sustainability" class="text-gray-600 hover:text-blue-600 transition">Sustainability</a>
+                    <a href="#sports" class="text-gray-600 hover:text-blue-600 transition">Sports</a>
+                    <a href="#career" class="text-gray-600 hover:text-blue-600 transition">Career</a>
+                </nav>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-blue-600 text-2xl">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Nav (caché par défaut) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-4 py-2 space-y-2 shadow-lg">
+            <a href="#welcome" class="text-gray-600 hover:text-blue-600 transition">Welcome</a>
+            <a href="#engineering" class="block w-full text-left py-2 hover:text-blue-600">Engineering</a>
+            <a href="#mobility" class="block w-full text-left py-2 hover:text-blue-600">Mobility</a>
+            <a href="#sustainability" class="block w-full text-left py-2 hover:text-blue-600">Sustainability</a>
+            <a href="#sports" class="block w-full text-left py-2 hover:text-blue-600">Sports</a>
+            <a href="#career" class="block w-full text-left py-2 hover:text-blue-600">Career</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="welcome" class="pt-24 pb-16 bg-gradient-to-br from-blue-50 to-orange-50">
+        <!-- Calque semi-transparent pour garder le texte lisible -->
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+
+           <div class="mb-6 flex justify-center">
+                <img src="https://i.ibb.co/8L6JH3n1/IMG-0030.jpg" alt="Timéo" class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg">
+            </div>
+          
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 text-gray-900">Lafont- -Lumbreras Timéo</h1>
+            <p class="text-xl text-gray-800 mb-8 max-w-3xl mx-auto font-medium">Student in Electronics, Electrical Energy and Automation Engineering</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="flex items-center gap-2 bg-white px-6 py-3 rounded-full shadow-sm border border-gray-100">
+                    <i class="fa-solid fa-graduation-cap text-xl text-blue-600"></i>
+                    <span class="font-semibold text-gray-800">Engineering Student</span>
+                </div>
+                <div class="flex items-center gap-2 bg-white px-6 py-3 rounded-full shadow-sm border border-gray-100">
+                    <i class="fa-solid fa-plane text-xl text-orange-500"></i>
+                    <span class="font-semibold text-gray-800">Aerospace Bound</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- RESUME SECTION -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">Resume & Elevator Pitch</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8 mt-12">
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+                        <i class="fa-regular fa-file-lines text-xl text-blue-600"></i>
+                        Resume (French)
+                    </h3>
+                    <a href="https://drive.google.com/file/d/1PsRS4lHs7LWqjZv8hhHJF12NMOiyVWys/view?usp=sharing" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
+                        <i class="fa-solid fa-download"></i>
+                        <span>Download Resume (FR)</span>
+                    </a>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+                        <i class="fa-regular fa-file-lines text-xl text-blue-600"></i>
+                        Resume (English)
+                    </h3>
+                    <a href="https://drive.google.com/file/d/1eiMWqUEvwMIyMH6GmunylGAYCR7lxTR_/view?usp=sharing" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
+                        <i class="fa-solid fa-download"></i>
+                        <span>Download Resume (EN)</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+                    <i class="fa-solid fa-video text-xl text-orange-500"></i>
+                    Elevator Pitch
+                </h3>
+                <a href="https://drive.google.com/file/d/1xCvuvdjRm0AOLqH9YbEo4EJNAl4_MOO0/view?usp=sharing" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 bg-orange-500 text-white rounded-lg hover:bg-orange-600 transition">
+                    <i class="fa-solid fa-play"></i>
+                    <span>Watch Elevator Pitch</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+  
+        <!-- ENGINEERING SECTION -->
+    <section id="engineering" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">Engineering Expertise</h2>
+            <p class="section-subtitle">Core technical courses and academic achievements in Electronics & Automation</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Card 1: Programming & Architecture -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-blue-100 mb-4">
+                        <i class="fa-solid fa-code text-xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Programming & Architecture</h3>
+                    <p class="text-gray-500 text-sm mb-3">Software and hardware programming</p>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-500 flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                            <span>C++ / OOP: Object-oriented programming & system simulation</span>
+                        </li>
+                        <li class="text-sm text-gray-500 flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                            <span>VHDL: Logic design & FPGA programming</span>
+                        </li>
+                        <li class="text-sm text-gray-500 flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                            <span>Microprocessors & Computer Architecture</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Electronics & Circuits -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-blue-100 mb-4">
+                        <i class="fa-solid fa-microchip text-xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Electronics & Circuits</h3>
+                    <p class="text-gray-500 text-sm mb-3">Analog and digital circuit design</p>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-500 flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                            <span>Analog RF/LF: Amplification classes, PLL, and oscillators</span>
+                        </li>
+                        <li class="text-sm text-gray-500 flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                            <span>Logic Systems: Digital circuit design and integration</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Signal & Automation -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-blue-100 mb-4">
+                        <i class="fa-solid fa-wave-square text-xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Signal & Automation</h3>
+                    <p class="text-gray-500 text-sm mb-3">Control systems and data processing</p>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-500 flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                            <span>Signal Processing: Random signals and information processing</span>
+                        </li>
+                        <li class="text-sm text-gray-500 flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                            <span>Automation: Feedback loops and control theory</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 4: Electromagnetism & Propagation -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-blue-100 mb-4">
+                        <i class="fa-solid fa-satellite-dish text-xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Electromagnetism & Propagation</h3>
+                    <p class="text-gray-500 text-sm mb-3">High-frequency waves and transmission</p>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-500 flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                            <span>Free space propagation and ideal passive circuits</span>
+                        </li>
+                        <li class="text-sm text-gray-500 flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                            <span>Transmission lines and electromagnetic theory</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 5: Applied Mathematics -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-blue-100 mb-4">
+                        <i class="fa-solid fa-calculator text-xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Applied Mathematics</h3>
+                    <p class="text-gray-500 text-sm mb-3">Mathematical foundations for engineering</p>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-500 flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                            <span>Probability and statistical analysis</span>
+                        </li>
+                        <li class="text-sm text-gray-500 flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                            <span>Numerical analysis and integration models</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 6: Connected Objects & Systems -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-blue-100 mb-4">
+                        <i class="fa-solid fa-wifi text-xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Connected Objects & Systems</h3>
+                    <p class="text-gray-500 text-sm mb-3">IoT and measurement systems</p>
+                    <ul class="space-y-2">
+                        <li class="text-sm text-gray-500 flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                            <span>Connected Objects: IoT architectures and protocols</span>
+                        </li>
+                        <li class="text-sm text-gray-500 flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                            <span>Instrumentation chain and system integration</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+                        <!-- ACADEMIC PROJECTS -->
+            <div class="mt-16">
+                <div class="text-center mb-10">
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Featured Technical Projects</h3>
+                    <p class="text-gray-500">Hands-on electronics, signal processing, and system integration realizations</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Project 1 -->
+                    <div class="card border-t-4 border-t-blue-600">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-3 py-1 rounded-full">Connected Object • 2026</span>
+                            <i class="fa-solid fa-heart-pulse text-xl text-blue-600"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Optical Heart Rate Monitor</h4>
+                        <p class="text-gray-600 text-sm mb-4">Design and full integration of a connected optical pulse sensor. Handled optical signal acquisition via photodiode, analog signal conditioning and filtering, digital processing, and final system integration.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 bg-gray-100 text-gray-700 rounded text-xs font-medium">Photodiode Acquisition</span>
+                            <span class="px-2.5 py-1 bg-gray-100 text-gray-700 rounded text-xs font-medium">Signal Processing</span>
+                            <span class="px-2.5 py-1 bg-gray-100 text-gray-700 rounded text-xs font-medium">IoT Integration</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="card border-t-4 border-t-blue-600">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-3 py-1 rounded-full">Analog &amp; RF • 2026</span>
+                            <i class="fa-solid fa-broadcast-tower text-xl text-blue-600"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">FM-Modulated IR Optical Audio Transmission</h4>
+                        <p class="text-gray-600 text-sm mb-4">End-to-end design, simulation, and hardware implementation of an analog audio transmission and reception chain operating over a frequency-modulated (FM) infrared optical carrier.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2.5 py-1 bg-gray-100 text-gray-700 rounded text-xs font-medium">Analog Electronics</span>
+                            <span class="px-2.5 py-1 bg-gray-100 text-gray-700 rounded text-xs font-medium">FM Modulation</span>
+                            <span class="px-2.5 py-1 bg-gray-100 text-gray-700 rounded text-xs font-medium">Infrared Optics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+        <!-- MOBILITY SECTION -->
+    <section id="mobility" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">International Mobility &amp; Goals</h2>
+            <p class="section-subtitle">Targeting a double degree and a long-term career in North America</p>
+            
+            <!-- 3 cartes de présentation -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1: International Academic Mobility -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-orange-100 mb-4">
+                        <i class="fa-solid fa-graduation-cap text-xl text-orange-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-1">Academic Mobility in Quebec</h3>
+                    <p class="text-blue-600 text-sm font-semibold mb-3">ÉTS • Concordia • Sherbrooke</p>
+                    <p class="text-gray-500 text-sm">Actively preparing for an international academic mobility in Quebec for my 3rd year, targeting top engineering universities: ÉTS (École de technologie supérieure), Concordia University, and Université de Sherbrooke. This experience is a key milestone to deepen my technical expertise within a leading North American aerospace and engineering hub.</p>
+                </div>
+
+                <!-- Card 2: North American Career -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-orange-100 mb-4">
+                        <i class="fa-solid fa-rocket text-xl text-orange-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-1">Professional Aspirations</h3>
+                    <p class="text-blue-600 text-sm font-semibold mb-3">North American Industry</p>
+                    <p class="text-gray-500 text-sm">Strongly motivated to launch my professional career in North America. I aim to integrate into the dynamic aerospace sector, bringing my French engineering rigor to highly innovative and ambitious projects.</p>
+                </div>
+
+                <!-- Card 3: Cultural Immersion -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-orange-100 mb-4">
+                        <i class="fa-solid fa-earth-americas text-xl text-orange-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-1">Cultural Immersion</h3>
+                    <p class="text-blue-600 text-sm font-semibold mb-3">Life &amp; Work Culture</p>
+                    <p class="text-gray-500 text-sm">Deeply drawn to the North American lifestyle and collaborative work culture. I am eager to fully immerse myself in the local environment, build a global network, and thrive in a multicultural setting.</p>
+                </div>
+            </div>
+
+            <!-- MOBILITY ROADMAP (en pleine largeur) -->
+            <div class="mt-16">
+                <div class="text-center mb-10">
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2">International Mobility Roadmap</h3>
+                    <p class="text-gray-600 mb-4">Aerospace &amp; System Integration — Double Degree (M.Eng. / Maîtrise) in Quebec, Canada</p>
+                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-green-100 text-green-800 text-sm font-semibold">
+                        <i class="fa-solid fa-circle-check"></i>
+                        ~18 months abroad (~78 weeks) — Exceeds ENSEEIHT 18-week requirement
+                    </span>
+                </div>
+
+                <!-- Grille 3 colonnes (2 lignes de 3 cartes) -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <!-- Step 1 -->
+                    <div class="card border-t-4 border-t-orange-500">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-orange-600 bg-orange-50 px-3 py-1 rounded-full">Dec 2026 – Jan 2027</span>
+                            <span class="w-7 h-7 rounded-full bg-orange-500 text-white text-sm font-bold flex items-center justify-center">1</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-900 mb-2">Strategy, Ranking &amp; Applications</h4>
+                        <ul class="space-y-1.5 text-sm text-gray-600">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>Target ranking (Mouv'box):</strong> 1. ÉTS Montréal • 2. Concordia University • 3. Université de Sherbrooke.</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>Application package:</strong> Tailored FR/EN CV (ONERA, MECAPROTEC, PPL, projects) &amp; Professional Project sheet.</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>Validation checks:</strong> English C1 confirmed &amp; PFE credit transfer rules verified with International Relations.</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="card border-t-4 border-t-orange-500">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-orange-600 bg-orange-50 px-3 py-1 rounded-full">Feb 2027 – May 2027</span>
+                            <span class="w-7 h-7 rounded-full bg-orange-500 text-white text-sm font-bold flex items-center justify-center">2</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-900 mb-2">Selection &amp; Academic Safeguard</h4>
+                        <ul class="space-y-1.5 text-sm text-gray-600">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>2nd-year validation:</strong> Validate 100% of current-year courses (mandatory for Double Degree).</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>Official admissions:</strong> ENSEEIHT placement, host university files (transcripts, syllabus, references) &amp; acceptance.</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>Early PFE prospecting:</strong> Identify 6-month aerospace/space internships in Canada or France.</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="card border-t-4 border-t-orange-500">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-orange-600 bg-orange-50 px-3 py-1 rounded-full">Jun 2027 – Aug 2027</span>
+                            <span class="w-7 h-7 rounded-full bg-orange-500 text-white text-sm font-bold flex items-center justify-center">3</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-900 mb-2">Immigration, Budget &amp; Logistics</h4>
+                        <ul class="space-y-1.5 text-sm text-gray-600">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>Canadian immigration:</strong> Apply for CAQ, Study Permit, and Co-op Work Permit (for a Canadian PFE).</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>Budget &amp; setup:</strong> Quebec–France tuition agreement, housing, and international health insurance.</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>Departure prep:</strong> Validate S8 exams and finalize Fall 2027 course registration.</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="card border-t-4 border-t-orange-500">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-orange-600 bg-orange-50 px-3 py-1 rounded-full">Sep 2027 – Aug 2028</span>
+                            <span class="w-7 h-7 rounded-full bg-orange-500 text-white text-sm font-bold flex items-center justify-center">4</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-900 mb-2">Academic Year in Quebec</h4>
+                        <ul class="space-y-1.5 text-sm text-gray-600">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>Graduate coursework (30–36 credits):</strong> Master's in Aerospace &amp; System Integration + CIMGAS courses (Polytechnique, McGill, ÉTS, Concordia).</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>Performance target:</strong> Maintain GPA (≥ 2.70/4.30 at Concordia/Sherbrooke or ≥ 3.00/4.30 at ÉTS).</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>PFE agreement:</strong> Sign the 6-month internship contract approved by both institutions.</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="card border-t-4 border-t-orange-500">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-orange-600 bg-orange-50 px-3 py-1 rounded-full">Autumn 2028 – Early 2029</span>
+                            <span class="w-7 h-7 rounded-full bg-orange-500 text-white text-sm font-bold flex items-center justify-center">5</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-900 mb-2">6-Month PFE &amp; Dual Graduation</h4>
+                        <ul class="space-y-1.5 text-sm text-gray-600">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>Industrial internship:</strong> 6-month engineering project in aerospace, avionics, or embedded systems.</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-orange-500 mt-1"></i><span><strong>Dual degree:</strong> Technical report, jury defense, and graduation with both the INP-ENSEEIHT Engineering Degree and the Quebec M.Eng.</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Step 6 -->
+                    <div class="card border-t-4 border-t-blue-600">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-3 py-1 rounded-full">Early 2029+</span>
+                            <span class="w-7 h-7 rounded-full bg-blue-600 text-white text-sm font-bold flex items-center justify-center">6</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-900 mb-2">Career Launch in North America</h4>
+                        <ul class="space-y-1.5 text-sm text-gray-600">
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-blue-600 mt-1"></i><span><strong>Target roles:</strong> System Integration Engineer, Avionics / Embedded Systems Engineer, or Flight Systems Engineer.</span></li>
+                            <li class="flex items-start gap-2"><i class="fa-solid fa-angle-right text-blue-600 mt-1"></i><span><strong>Ecosystem:</strong> Montreal aerospace hub (Bombardier, Pratt &amp; Whitney Canada, CAE, Bell Textron, Airbus Canada) with a C1 bilingual profile.</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Callout Boxes: Carbon Footprint & Plan B -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Carbon Footprint Box -->
+                    <div class="card bg-green-50/60 border-green-200">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 rounded-lg bg-green-100 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-leaf text-lg text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-900">Carbon Footprint (ADEME Assessment)</h4>
+                                <p class="text-xs font-semibold text-green-700">ENSEEIHT Limit: 6 tCO₂e max</p>
+                            </div>
+                        </div>
+                        <ul class="space-y-1.5 text-sm text-gray-700">
+                            <li><strong>Estimated footprint:</strong> <span class="font-bold text-green-800">2.04 tCO₂e </span></li>
+                            <li><strong>Main driver:</strong> Round-trip transatlantic flight (Toulouse ↔ Montreal).</li>
+                            <li><strong>Mitigation:</strong> Limit extra air travel during the stay, favor public transit/rail (STM, REM) and low-carbon campus housing.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Plan B Box -->
+                    <div class="card bg-blue-50/60 border-blue-200">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-route text-lg text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-900">Contingency Plan</h4>
+                                <p class="text-xs font-semibold text-blue-700">Risk Management &amp; Backup Options</p>
+                            </div>
+                        </div>
+                        <ul class="space-y-1.5 text-sm text-gray-700">
+                            <li><strong>Choice cascading:</strong> If not admitted to ÉTS (Choice 1), priority shifts to Concordia University (Choice 2, English) or Université de Sherbrooke (Choice 3, French).</li>
+                            <li><strong>Academic backup:</strong> 1-semester Erasmus+ exchange at <strong>NTNU (Trondheim, Norway)</strong> — English-taught Master's courses in Engineering Cybernetics &amp; Embedded Systems (~16–18+ weeks).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+        <!-- SUSTAINABILITY SECTION -->
+    <section id="sustainability" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">Sustainability & Civic Engagement</h2>
+            <p class="section-subtitle">Contributing to a better future through responsible engineering</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1: Red Cross -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-green-100 mb-4">
+                        <i class="fa-solid fa-hand-holding-heart text-xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Red Cross Volunteer</h3>
+                    <p class="text-gray-500 text-sm">One year of dedicated volunteer work with the Red Cross. I actively participated in food distribution, organized local collection drives, and supported community outreach programs to help vulnerable populations, developing strong teamwork and crisis management skills.</p>
+                </div>
+
+                <!-- Card 2: Space Project -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-green-100 mb-4">
+                        <i class="fa-solid fa-satellite text-xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Sustainable Space Project</h3>
+                    <p class="text-gray-500 text-sm">Academic research project focused on sustainable space management. I studied the growing threat of space debris and explored innovative engineering solutions for orbital pollution control, aligning my passion for aerospace with crucial environmental responsibilities.</p>
+                </div>
+
+                <!-- Card 3: Tutoring -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-green-100 mb-4">
+                        <i class="fa-solid fa-book-open-reader text-xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Volunteer Academic Tutor</h3>
+                    <p class="text-gray-500 text-sm">Provided volunteer tutoring and homework assistance to middle and high school students. Focusing primarily on mathematics and sciences, I helped younger students build confidence, develop effective learning methodologies, and achieve their academic goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+        <!-- SPORTS SECTION -->
+    <section id="sports" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">Sports & Other Activities</h2>
+            <p class="section-subtitle">Balancing academic excellence with physical discipline and personal passions</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1: Tennis -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-purple-100 mb-4">
+                        <i class="fa-solid fa-trophy text-xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Competitive Tennis</h3>
+                    <p class="text-gray-500 text-sm">With 15 years of competitive tennis practice, this long-term commitment has forged my discipline, strategic thinking, and ability to perform under pressure. It taught me the value of perseverance, continuous self-improvement, and sportsmanship.</p>
+                </div>
+
+                <!-- Card 2: Multisport & Marathon -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-purple-100 mb-4">
+                        <i class="fa-solid fa-person-running text-xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Athletics & Outdoors</h3>
+                    <p class="text-gray-500 text-sm">Passionate about maintaining a dynamic lifestyle through weightlifting, running, and mountain hiking. A major personal milestone was successfully completing the Barcelona Marathon, demonstrating strong endurance, mental resilience, and rigorous long-term training.</p>
+                </div>
+
+                <!-- Card 3: Pilot License -->
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-purple-100 mb-4">
+                        <i class="fa-solid fa-plane text-xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Private Pilot License</h3>
+                    <p class="text-gray-500 text-sm">Holder of a Private Pilot License (PPL), reflecting my deep dedication to aviation. This demanding training sharpened my situational awareness, rapid decision-making under stress, and strict adherence to safety protocols. It provides me with practical, hands-on experience in flight mechanics and navigation, perfectly complementing my aerospace engineering goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CAREER SECTION -->
+    <section id="career" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="section-title">Career Development</h2>
+            <p class="section-subtitle">Preparing for a successful engineering career</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-indigo-100 mb-4">
+                        <i class="fa-solid fa-suitcase text-xl text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Internships</h3>
+                    <p class="text-gray-500 text-sm">I completed a research internship at ONERA, where I worked on data analysis in the aerospace field. This experience strengthened my technical and analytical skills and confirmed my interest in project management within high-tech environments.</p>
+                </div>
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-indigo-100 mb-4">
+                        <i class="fa-solid fa-diagram-project text-xl text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Professional Network</h3>
+                    <p class="text-gray-500 text-sm">Through my studies at N7 and my internship at ONERA, I started building a professional network of engineers, researchers, and alumni. I also use LinkedIn to stay connected with professionals in the aerospace and finance sectors.</p>
+                </div>
+                <div class="card">
+                    <div class="w-12 h-12 rounded-lg flex items-center justify-center bg-indigo-100 mb-4">
+                        <i class="fa-solid fa-bullseye text-xl text-indigo-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Career Goals</h3>
+                    <p class="text-gray-500 text-sm">In the medium term, I aim to work in project management within an aeronautics company, ideally in North America. I want to combine technical understanding with leadership and strategic decision-making.</p>
+                </div>
+            </div>
+                        <!-- PPP DOCUMENTS & RESOURCES -->
+            <div class="mt-16 bg-gray-50 p-8 rounded-2xl border border-gray-200">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2">PPP Career Project — Supporting Documents</h3>
+                    <p class="text-gray-600 text-sm">Direct access to my application file, internship report, networking proofs, and January PPP presentation</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- 1. Job Ad -->
+                    <a href="https://drive.google.com/file/d/1M_RmvFMhmxcnQfA_UXnb2C0RisMZWMA9/view?usp=sharing" target="_blank" class="card flex items-center gap-4 hover:border-indigo-400">
+                        <div class="w-11 h-11 rounded-lg bg-indigo-100 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-briefcase text-lg text-indigo-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-sm">Target Job Ad (Airbus)</h4>
+                            <p class="text-xs text-gray-500">TCAS Surveillance Test Team</p>
+                        </div>
+                    </a>
+
+                    <!-- 2. Cover Letter -->
+                    <a href="LIEN_DRIVE_LETTRE_MOTIVATION_PDF" target="_blank" class="card flex items-center gap-4 hover:border-indigo-400">
+                        <div class="w-11 h-11 rounded-lg bg-indigo-100 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-envelope-open-text text-lg text-indigo-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-sm">Cover Letter (FR)</h4>
+                            <p class="text-xs text-gray-500">Tailored to Airbus TCAS offer</p>
+                        </div>
+                    </a>
+
+                      <!-- 3. ONERA Internship Summary -->
+                    <a href="https://drive.google.com/file/d/18opMBykL3JLLsCt9BOkMtA9h2z3tOFCz/view?usp=sharing" target="_blank" class="card flex items-center gap-4 hover:border-indigo-400">
+                        <div class="w-11 h-11 rounded-lg bg-blue-100 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-lock text-lg text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-sm">ONERA Internship Summary</h4>
+                            <p class="text-xs text-gray-500">Public overview (Full report under NDA)</p>
+                        </div>
+                    </a>
+
+                        <!-- 4. My Job Glasses / Networking -->
+                    <a href="https://drive.google.com/file/d/17a75Bcp7OFvLQKm61xJJmsjtSnlAzfNO/view?usp=sharing" target="_blank" class="card flex items-center gap-4 hover:border-indigo-400">
+                        <div class="w-11 h-11 rounded-lg bg-green-100 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-user-check text-lg text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-sm">Networking &amp; Mentors</h4>
+                            <p class="text-xs text-gray-500">MJG Certificates &amp; Aerospace Interviews</p>
+                        </div>
+                    </a>
+
+                    <!-- 5. PPP Presentation Slides -->
+                    <a href="https://drive.google.com/file/d/1j_QvptH2-5rK3UYTK58gdJSn4vEcZuAa/view?usp=sharing" target="_blank" class="card flex items-center gap-4 hover:border-orange-400">
+                        <div class="w-11 h-11 rounded-lg bg-orange-100 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-presentation-screen fa-display text-lg text-orange-500"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-sm">PPP Presentation Slides</h4>
+                            <p class="text-xs text-gray-500">January 2027 Oral Exam (PDF)</p>
+                        </div>
+                    </a>
+
+                    <!-- 6. LinkedIn Profile -->
+                    <a href="https://www.linkedin.com/in/tim%C3%A9o-lafont-lumbreras-4011542a6/" target="_blank" class="card flex items-center gap-4 hover:border-blue-400">
+                        <div class="w-11 h-11 rounded-lg bg-blue-100 flex items-center justify-center shrink-0">
+                            <i class="fa-brands fa-linkedin text-xl text-blue-700"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-sm">LinkedIn Profile</h4>
+                            <p class="text-xs text-gray-500">Professional Network &amp; Activity</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-400 mb-6">
+                Engineering Portfolio - Academic Journey & Professional Development
+            </p>
+            <div class="flex justify-center mb-6">
+                <a href="https://www.linkedin.com/in/tim%C3%A9o-lafont-lumbreras-4011542a6/" target="_blank" class="text-gray-400 hover:text-white transition">
+                    <i class="fa-brands fa-linkedin text-3xl"></i>
+                </a>
+            </div>
+            <p class="text-sm text-gray-500">
+                © 2026 All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Petit script pour le menu sur téléphone -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const links = menu.querySelectorAll('a');
+        
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+        
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
